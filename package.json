@@ -1,0 +1,15 @@
+{
+  "name": "pulseweft",
+  "version": "1.0.0",
+  "description": "Offline drum sequencer and deterministic stereo rhythm renderer for the browser and Node.",
+  "license": "MIT",
+  "main": "src/rhythm.js",
+  "bin": { "pulseweft": "src/render.js" },
+  "files": ["src/", "index.html", "examples/", "README.zh-CN.md", "docs/", "tools/standalone.cjs"],
+  "scripts": {
+    "test": "node --test tests/engine.test.js tests/cli.test.js tests/format.test.js",
+    "demo": "node src/render.js examples/night-train.json demo.wav"
+  },
+  "engines": { "node": ">=20" },
+  "keywords": ["music", "drum-machine", "sequencer", "offline", "wav", "midi"]
+}
