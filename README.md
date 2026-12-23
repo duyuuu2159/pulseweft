@@ -10,6 +10,8 @@ Open **index.html** from an extracted checkout, or double-click the standalone
 **pulseweft.html** if you have the release file. No server, sample pack,
 account, network or build step. Press **Play** to hear *Night Train*.
 
+**Language links.** Open `pulseweft.html?lang=zh-CN` or append `?lang=en` to the editor URL to choose the initial UI language. Without a recognised value the usual default applies. The language switch stays available.
+
 ## A one-minute session
 
 1. Pick a preset from the pattern title. Click a pad to toggle it. Shift-click

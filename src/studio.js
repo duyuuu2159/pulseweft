@@ -47,8 +47,12 @@
     try { localStorage.setItem("pulseweft." + key, value); return true; }
     catch { return false; }
   };
-  let lang = read("lang") || (/^zh/i.test(navigator.language) ? "zh" : "en");
-  if (!["zh", "en"].includes(lang)) lang = "en";
+  const linkedLocale = new URLSearchParams(location.search).get("lang")?.toLowerCase();
+  const linkedLanguage = ["zh", "zh-cn", "zh-hans"].includes(linkedLocale) ? "zh"
+    : linkedLocale === "en" ? "en" : null;
+  const savedLanguage = read("lang");
+  let lang = linkedLanguage ?? (["zh", "en"].includes(savedLanguage)
+    ? savedLanguage : /^zh/i.test(navigator.language) ? "zh" : "en");
   const t = key => words[lang][key];
   let data = W.preset();
   try { data = W.validate(JSON.parse(read("project"))); } catch { /* first visit or invalid cache */ }
