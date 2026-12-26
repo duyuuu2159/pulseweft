@@ -1,3 +1,5 @@
+> **Development has moved.** [Open the maintained project](https://github.com/duyuuu2159/duyu-offline/tree/main/apps/pulseweft). This repository preserves the original versions and history.
+
 # Pulseweft
 
 **Sketch a beat, keep the project and take the loop into your DAW.**

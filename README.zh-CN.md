@@ -1,3 +1,5 @@
+> **维护地址已变更。** [查看新版源码和文档](https://github.com/duyuuu2159/duyu-offline/blob/main/apps/pulseweft/README.zh-CN.md) · 本仓库保留原有版本与提交记录。
+
 # Pulseweft · 离线节奏工作室
 
 把想法敲成 16 步节奏，导出立体声 WAV、MIDI 鼓轨或可继续编辑的 JSON。无需账号、采样包或服务器。
